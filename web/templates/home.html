@@ -1,0 +1,174 @@
+
+{% extends 'base.html' %}
+
+{% block title %}Home | TopClosetVault{% endblock %}
+
+{% block content %}
+
+<!-- Hero Section -->
+<section class="relative overflow-hidden bg-luxury-green text-white">
+
+    <div class="mx-auto grid max-w-7xl items-center gap-12 px-6 py-24 md:grid-cols-2 md:py-32">
+
+        <div>
+            <p class="mb-5 text-sm font-semibold uppercase tracking-[0.3em] text-luxury-gold">
+                The Art of Luxury Fashion
+            </p>
+
+            <h1 class="text-5xl font-bold leading-tight md:text-7xl">
+                Elegance Is
+                <span class="block text-luxury-gold">Timeless.</span>
+            </h1>
+
+            <p class="mt-7 max-w-lg text-lg leading-8 text-gray-200">
+                Discover an exclusive world of premium fashion,
+                exceptional designers and timeless collections.
+            </p>
+
+            <div class="mt-10 flex flex-wrap gap-4">
+                <a href="#collections"
+                   class="bg-luxury-gold px-8 py-4 font-semibold text-white transition hover:bg-white hover:text-luxury-green">
+                    Explore Collection
+                </a>
+
+                <a href="#about"
+                   class="border border-white px-8 py-4 transition hover:bg-white hover:text-luxury-green">
+                    Discover More
+                </a>
+            </div>
+        </div>
+
+        <!-- Hero Image -->
+        <div class="relative">
+            <div class="absolute -inset-4 border border-luxury-gold"></div>
+
+            <img
+                src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1200&q=85"
+                alt="Luxury fashion collection"
+                class="relative h-[480px] w-full object-cover"
+            >
+        </div>
+
+    </div>
+</section>
+
+
+<!-- Brand Introduction -->
+<section id="about" class="bg-luxury-cream px-6 py-20 text-center">
+
+    <p class="text-sm font-semibold uppercase tracking-[0.3em] text-luxury-gold">
+        Welcome to TopClosetVault
+    </p>
+
+    <h2 class="mx-auto mt-5 max-w-3xl text-3xl font-bold text-luxury-green md:text-5xl">
+        Where Style Meets Exclusivity
+    </h2>
+
+    <p class="mx-auto mt-6 max-w-2xl leading-8 text-gray-600">
+        A curated destination for those who appreciate quality,
+        individuality and the finest expressions of fashion.
+    </p>
+
+</section>
+
+
+<!-- Collections -->
+<section id="collections" class="bg-white px-6 py-20">
+
+    <div class="mx-auto max-w-7xl">
+
+        <div class="mb-12 text-center">
+            <p class="text-sm font-semibold uppercase tracking-[0.3em] text-luxury-gold">
+                Curated For You
+            </p>
+
+            <h2 class="mt-4 text-4xl font-bold text-luxury-green">
+                Explore Our Collections
+            </h2>
+        </div>
+
+        <div class="grid gap-8 md:grid-cols-3">
+
+            <!-- Collection 1 -->
+            <div class="group overflow-hidden bg-luxury-cream">
+                <img
+                    src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=800&q=85"
+                    alt="Women's luxury fashion"
+                    class="h-96 w-full object-cover transition duration-500 group-hover:scale-105"
+                >
+
+                <div class="p-6 text-center">
+                    <h3 class="text-xl font-bold text-luxury-green">
+                        Women's Collection
+                    </h3>
+                    <p class="mt-2 text-sm text-gray-500">
+                        Discover timeless elegance
+                    </p>
+                </div>
+            </div>
+
+            <!-- Collection 2 -->
+            <div class="group overflow-hidden bg-luxury-cream">
+                <img
+                    src="https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=800&q=85"
+                    alt="Men's luxury fashion"
+                    class="h-96 w-full object-cover transition duration-500 group-hover:scale-105"
+                >
+
+                <div class="p-6 text-center">
+                    <h3 class="text-xl font-bold text-luxury-green">
+                        Men's Collection
+                    </h3>
+                    <p class="mt-2 text-sm text-gray-500">
+                        Refined style for every occasion
+                    </p>
+                </div>
+            </div>
+
+            <!-- Collection 3 -->
+            <div class="group overflow-hidden bg-luxury-cream">
+                <img
+                    src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=800&q=85"
+                    alt="Designer fashion collection"
+                    class="h-96 w-full object-cover transition duration-500 group-hover:scale-105"
+                >
+
+                <div class="p-6 text-center">
+                    <h3 class="text-xl font-bold text-luxury-green">
+                        Designer Collection
+                    </h3>
+                    <p class="mt-2 text-sm text-gray-500">
+                        Exceptional designer pieces
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- Call To Action -->
+<section class="bg-luxury-green px-6 py-20 text-center text-white">
+
+    <p class="text-sm uppercase tracking-[0.3em] text-luxury-gold">
+        Your Style, Your Identity
+    </p>
+
+    <h2 class="mt-5 text-3xl font-bold md:text-5xl">
+        Experience Fashion Differently
+    </h2>
+
+    <p class="mx-auto mt-5 max-w-xl text-gray-200">
+        Explore a world where every detail represents luxury,
+        craftsmanship and individuality.
+    </p>
+
+    <a href="#collections"
+       class="mt-8 inline-block bg-luxury-gold px-8 py-4 font-semibold transition hover:bg-white hover:text-luxury-green">
+        Explore Now
+    </a>
+
+</section>
+
+{% endblock %}

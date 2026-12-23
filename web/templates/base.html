@@ -1,0 +1,101 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>{% block title %}TopClosetVault | Luxury Fashion{% endblock %}</title>
+
+    <link rel="stylesheet" href="{% static 'css/output.css' %}">
+
+    {% block extra_css %}{% endblock %}
+</head>
+
+<body class="bg-luxury-cream text-luxury-dark antialiased">
+
+    <!-- Header -->
+    <header class="bg-luxury-green text-white shadow-lg">
+        <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-5">
+
+            <!-- Logo -->
+            <a href="/" class="text-2xl font-bold tracking-widest">
+                TOPCLOSET<span class="text-luxury-gold">VAULT</span>
+            </a>
+
+            <!-- Navigation -->
+            <nav class="hidden items-center gap-8 md:flex">
+                <a href="/" class="transition hover:text-luxury-gold">Home</a>
+                <a href="#" class="transition hover:text-luxury-gold">Collection</a>
+                <a href="#" class="transition hover:text-luxury-gold">Designers</a>
+                <a href="#" class="transition hover:text-luxury-gold">About</a>
+                <a href="#" class="transition hover:text-luxury-gold">Contact</a>
+            </nav>
+
+            <!-- Account Button -->
+            <a href="#"
+               class="rounded border border-luxury-gold px-5 py-2 text-sm transition hover:bg-luxury-gold">
+                My Account
+            </a>
+
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="min-h-screen">
+        {% block content %}
+        {% endblock %}
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-luxury-dark text-white">
+        <div class="mx-auto max-w-7xl px-6 py-12">
+
+            <div class="grid gap-10 md:grid-cols-3">
+
+                <div>
+                    <h2 class="text-xl font-bold tracking-widest">
+                        TOPCLOSET<span class="text-luxury-gold">VAULT</span>
+                    </h2>
+                    <p class="mt-4 text-sm leading-7 text-gray-300">
+                        Discover premium fashion, exclusive collections
+                        and timeless luxury.
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="mb-4 font-semibold text-luxury-gold">
+                        Quick Links
+                    </h3>
+                    <ul class="space-y-3 text-sm text-gray-300">
+                        <li><a href="/" class="hover:text-white">Home</a></li>
+                        <li><a href="#" class="hover:text-white">Collection</a></li>
+                        <li><a href="#" class="hover:text-white">Designers</a></li>
+                        <li><a href="#" class="hover:text-white">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="mb-4 font-semibold text-luxury-gold">
+                        Contact
+                    </h3>
+                    <p class="text-sm leading-7 text-gray-300">
+                        Email: info@topclosetvault.com
+                    </p>
+                    <p class="text-sm text-gray-300">
+                        Premium Fashion Experience
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="mt-10 border-t border-gray-600 pt-6 text-center text-sm text-gray-400">
+                © 2026 TopClosetVault. All Rights Reserved.
+            </div>
+
+        </div>
+    </footer>
+
+</body>
+</html>

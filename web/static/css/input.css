@@ -1,0 +1,11 @@
+
+@import "tailwindcss";
+
+@theme {
+    --color-luxury-green: #0E4D47;
+    --color-luxury-gold: #8C6A1F;
+    --color-luxury-rust: #B4552B;
+    --color-luxury-cream: #F8F6F0;
+    --color-luxury-dark: #172522;
+    --color-luxury-white: #FFFFFF;
+}
